@@ -1,0 +1,134 @@
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.nav{
+  display: flex;
+  background-color: black;
+  justify-content: space-between;
+  color: white;
+}
+
+.nav .nav-left{
+  margin: 15px;
+  margin-top: 25px;
+  margin-left: 30px;
+  font-size: 25px;
+}
+.nav .nav-right ul{
+  display: flex;
+}
+
+.nav .nav-right ul a{
+  text-decoration: none;
+  list-style-type: none;
+  color: white;
+}
+.nav .nav-right ul li{
+  text-decoration: none;
+  list-style-type: none;
+  margin: 15px;
+  margin-right: 30px;
+  font-size: 18px;
+}
+
+
+/* ################ Post List ################ */
+
+.post-list{
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+
+}
+.post-list .post{
+  width: 25%;
+  border: 1px solid gray;
+  margin: 30px;
+  display: inline-block;
+  padding: 10px 15px;
+  transition: 0.5s;
+}
+.post-list .post:hover{
+  background-color: rgb(168, 167, 167);
+}
+
+.post .post-image{
+  width: 100%;
+  height: auto;
+}
+
+.post .post-title{
+  margin: 15px 0px;
+  font-size: 30px;
+  color: rgb(255, 85, 0);
+}
+.post .post-description{
+  margin: 15px 0px;
+}
+.post .post-message{
+    margin: 15px 0px;
+}
+
+.btn-details{
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  margin-top: 20px;
+  
+}
+
+/* ####### Form ##### */
+
+.form-container{
+  max-width: 600px;
+  background-color: #fff;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2{
+  text-align: center;
+  margin-bottom: 20px;
+}
+.form-container label{
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+.form-container input,
+.form-container textarea{
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: vertical;
+}
+.form-container button{
+  margin-top: 20px;
+  padding: 12px;
+  background: black;
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 20px;
+}
+.form-container button:hover{
+  background-color: #323334;
+}
+.btn-delete{
+  background-color: red;
+  color: white;
+  margin-top: 20px;
+}
